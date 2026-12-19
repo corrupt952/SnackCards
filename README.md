@@ -12,16 +12,10 @@ Beautiful card view for your Chrome Reading List in a side panel. Articles and v
 
 ### Setup
 
-1. Install Node.js
+1. Install Node.js and pnpm
 
     ```bash
     mise install
-    ```
-
-1. Install pnpm
-
-    ```bash
-    npm install -g pnpm
     ```
 
 1. Install dependencies
