@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect } from "preact/hooks";
 import { isVideoUrl } from "@/utils/videoUtils";
 import ArticleItem from "./components/ArticleItem";
 import VideoItem from "./components/VideoItem";
@@ -121,16 +121,16 @@ export default function App() {
               viewBox="0 0 24 24"
             >
               <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width={2}
                 d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
               />
             </svg>
             <input
               type="text"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onInput={(e) => setQuery(e.currentTarget.value)}
               placeholder="Search by title..."
               className="w-full pl-8 pr-8 py-1.5 text-xs bg-stone-50 dark:bg-stone-800 text-stone-900 dark:text-white placeholder-stone-400 dark:placeholder-stone-500 rounded-md border border-stone-200 dark:border-stone-700 focus:outline-none focus:border-stone-400 dark:focus:border-stone-500 transition-colors"
             />
@@ -140,7 +140,7 @@ export default function App() {
                 className="absolute right-2 top-1/2 -translate-y-1/2 p-0.5 text-stone-400 hover:text-stone-600 dark:hover:text-stone-300 transition-colors"
               >
                 <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
               </button>
             )}
