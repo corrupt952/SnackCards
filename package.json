@@ -21,17 +21,13 @@
   "license": "MIT",
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "@tailwindcss/typography": "0.5.20",
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@wxt-dev/module-react": "1.2.2",
-    "autoprefixer": "10.7.1",
-    "postcss": "8.5.35",
     "prettier": "3.10.3",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.4.4",
     "vitest": "5.1.2",
     "wxt": "0.21.5"
   },
